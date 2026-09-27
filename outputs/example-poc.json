@@ -1,0 +1,29 @@
+{
+  "status": "FINAL",
+  "environment": "lab",
+  "accounts": [
+    "A",
+    "B"
+  ],
+  "steps": [
+    "Create object as account A with sharing disabled.",
+    "Request same object as unrelated account B.",
+    "Compare returned protected fields with owner baseline."
+  ],
+  "expected": "Account B should receive 403 for private owner A object.",
+  "actual": "Account B received controlled private object.",
+  "evidence": [
+    "aa6d7dc1ed6c88c7e77a7dfa1bfd790495ab7b97028469e9cf8a5c4cb20b8c06",
+    "761335156ec5187b4d184e36be737ce247075c86a9dc12247c8f281bda7f0b8b",
+    "0ae447f01b0f1892b8ccbe0351af535e08099b6ecf033205b93be68985212ca0"
+  ],
+  "request_template": {
+    "method": "GET",
+    "url": "https://example.com/objects/1",
+    "headers": {
+      "Authorization": "[REDACTED]"
+    }
+  },
+  "note": "Template only. Do not execute until setup and authorization are verified. No shell commands are emitted.",
+  "credential_setup": "Replace the redacted Authorization value with Bearer <CONTROLLED_ACCOUNT_TOKEN> at execution time. Never store the real credential in this report."
+}

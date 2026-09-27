@@ -1,0 +1,59 @@
+
+> sentinel-memory-mcp@0.1.0 test
+> npm run build && node --test dist/tests/*.test.js
+
+
+> sentinel-memory-mcp@0.1.0 build
+> tsc
+
+(node:13420) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ live local evidence distinguishes vulnerable/public endpoints and reproduces report request (240.2031ms)
+(node:33460) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ context cache does not retain expired authorization (72.2834ms)
+✔ model memory cannot be stored as verified fact (40.5278ms)
+✔ evidence metadata tampering is detected, not just blob tampering (50.1202ms)
+(node:28440) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ WAL-safe snapshot and restore preserve durable state and refuse overwrite (128.5086ms)
+✔ MCP legacy real stdio discovery, validation, persistence (1080.8949ms)
+✔ MCP auto real stdio discovery, validation, persistence (1802.3257ms)
+✔ malformed, invented evidence and extra model commands rejected (8.994ms)
+✔ model timeout returns deterministic fallback (38.3454ms)
+(node:56336) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ 50 tasks recover after database restart and changed state requires retest (236.0337ms)
+✔ context includes relevant graph neighbors and surfaces human correction (84.1154ms)
+(node:48168) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ reports include reproducible setup and evidence and fail draft gate (124.9827ms)
+✔ human correction prevents stale final report (70.455ms)
+✔ redact JSON HTTP bodies and free-text secret assignments (0.5453ms)
+✔ retriage cannot erase an unresolved human correction (65.8374ms)
+(node:17660) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ scope rejects unknown authorization, private networks and host lookalikes (69.3967ms)
+✔ local lab: controlled requests, evidence redaction, redirects, size and rate limits (134.3664ms)
+✔ SQL/FTS injection does not cross projects; integrity checks detect edits (44.425ms)
+✔ unrecognized scope prohibitions fail closed for active requests (34.1207ms)
+(node:41152) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ canonical hashing, type distinction and path containment (4.6444ms)
+✔ redaction preserves structure (3.7374ms)
+✔ versioned memory, dedupe, current-only search, graph isolation, audit (90.3451ms)
+(node:45908) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ private object confirmed; public/shared/admin lookalikes rejected (94.8062ms)
+✔ unrelated endpoint evidence cannot confirm a finding (46.8744ms)
+✔ model supplied evidence cannot certify objective policy (126.3764ms)
+✔ CVSS published examples and zero impact (1.0099ms)
+✔ denied HTTP access cannot be confirmed by asserted claims (67.7484ms)
+ℹ tests 27
+ℹ suites 0
+ℹ pass 27
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3452.7193

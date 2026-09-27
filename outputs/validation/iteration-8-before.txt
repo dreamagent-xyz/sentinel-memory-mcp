@@ -1,0 +1,74 @@
+
+> sentinel-memory-mcp@0.1.0 test
+> npm run build && node --test dist/tests/*.test.js
+
+
+> sentinel-memory-mcp@0.1.0 build
+> tsc
+
+(node:34164) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ live local evidence distinguishes vulnerable/public endpoints and reproduces report request (267.7157ms)
+(node:36552) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ context cache does not retain expired authorization (82.4641ms)
+✔ model memory cannot be stored as verified fact (43.1434ms)
+✔ evidence metadata tampering is detected, not just blob tampering (47.1952ms)
+(node:48524) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ WAL-safe snapshot and restore preserve durable state and refuse overwrite (131.5184ms)
+✔ MCP legacy real stdio discovery, validation, persistence (1234.1626ms)
+✔ MCP auto real stdio discovery, validation, persistence (2148.4171ms)
+✔ malformed, invented evidence and extra model commands rejected (9.7242ms)
+✔ model timeout returns deterministic fallback (33.2924ms)
+(node:36188) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ 50 tasks recover after database restart and changed state requires retest (243.7033ms)
+✔ context includes relevant graph neighbors and surfaces human correction (80.6352ms)
+(node:49920) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ reports include reproducible setup and evidence and fail draft gate (140.717ms)
+✔ human correction prevents stale final report (65.6473ms)
+✔ redact JSON HTTP bodies and free-text secret assignments (0.6066ms)
+(node:8952) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ scope rejects unknown authorization, private networks and host lookalikes (76.0079ms)
+✔ local lab: controlled requests, evidence redaction, redirects, size and rate limits (148.9622ms)
+✔ SQL/FTS injection does not cross projects; integrity checks detect edits (49.8579ms)
+✖ unrecognized scope prohibitions fail closed for active requests (39.3092ms)
+(node:30488) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ canonical hashing, type distinction and path containment (4.6508ms)
+✔ redaction preserves structure (4.9462ms)
+✔ versioned memory, dedupe, current-only search, graph isolation, audit (106.9142ms)
+(node:15660) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ private object confirmed; public/shared/admin lookalikes rejected (98.5957ms)
+✔ unrelated endpoint evidence cannot confirm a finding (51.0302ms)
+✔ model supplied evidence cannot certify objective policy (146.4877ms)
+✔ CVSS published examples and zero impact (0.8789ms)
+ℹ tests 25
+ℹ suites 0
+ℹ pass 24
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4043.45
+
+✖ failing tests:
+
+test at dist\tests\security.test.js:59:1
+✖ unrecognized scope prohibitions fail closed for active requests (39.3092ms)
+  AssertionError [ERR_ASSERTION]: Missing expected rejection.
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async TestContext.<anonymous> (file:///C:/hunting-mcp/dist/tests/security.test.js:61:5)
+      at async Test.run (node:internal/test_runner/test:1125:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: /prohibition/i,
+    operator: 'rejects',
+    diff: 'simple'
+  }

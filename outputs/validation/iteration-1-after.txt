@@ -1,0 +1,23 @@
+
+> sentinel-memory-mcp@0.1.0 test
+> npm run build && node --test dist/tests/*.test.js
+
+
+> sentinel-memory-mcp@0.1.0 build
+> tsc
+
+✔ MCP legacy real stdio discovery, validation, persistence (925.3384ms)
+✔ MCP auto real stdio discovery, validation, persistence (1755.9326ms)
+(node:32844) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ canonical hashing, type distinction and path containment (3.7239ms)
+✔ redaction preserves structure (3.1483ms)
+✔ versioned memory, dedupe, current-only search, graph isolation, audit (62.7955ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3033.6176

@@ -1,0 +1,33 @@
+
+> sentinel-memory-mcp@0.1.0 test
+> npm run build && node --test dist/tests/*.test.js
+
+
+> sentinel-memory-mcp@0.1.0 build
+> tsc
+
+✔ MCP legacy real stdio discovery, validation, persistence (975.1894ms)
+✔ MCP auto real stdio discovery, validation, persistence (1746.57ms)
+(node:8508) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ 50 tasks recover after database restart and changed state requires retest (184.589ms)
+✔ context includes relevant graph neighbors and surfaces human correction (68.5076ms)
+(node:33916) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ canonical hashing, type distinction and path containment (3.6224ms)
+✔ redaction preserves structure (2.1613ms)
+✔ versioned memory, dedupe, current-only search, graph isolation, audit (65.151ms)
+(node:5060) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ private object confirmed; public/shared/admin lookalikes rejected (69.6168ms)
+✔ unrelated endpoint evidence cannot confirm a finding (44.2721ms)
+✔ model supplied evidence cannot certify objective policy (109.2962ms)
+✔ CVSS published examples and zero impact (0.7622ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3114.734

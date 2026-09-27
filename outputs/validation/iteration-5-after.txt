@@ -1,0 +1,40 @@
+
+> sentinel-memory-mcp@0.1.0 test
+> npm run build && node --test dist/tests/*.test.js
+
+
+> sentinel-memory-mcp@0.1.0 build
+> tsc
+
+✔ MCP legacy real stdio discovery, validation, persistence (1001.6937ms)
+✔ MCP auto real stdio discovery, validation, persistence (1751.5751ms)
+✔ malformed, invented evidence and extra model commands rejected (6.873ms)
+✔ model timeout returns deterministic fallback (37.1721ms)
+(node:39252) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ 50 tasks recover after database restart and changed state requires retest (194.6105ms)
+✔ context includes relevant graph neighbors and surfaces human correction (69.5946ms)
+(node:50828) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ reports include reproducible setup and evidence and fail draft gate (93.9489ms)
+✔ human correction prevents stale final report (60.8752ms)
+✔ redact JSON HTTP bodies and free-text secret assignments (0.4533ms)
+(node:33828) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ canonical hashing, type distinction and path containment (2.9115ms)
+✔ redaction preserves structure (2.6496ms)
+✔ versioned memory, dedupe, current-only search, graph isolation, audit (79.8807ms)
+(node:26672) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ private object confirmed; public/shared/admin lookalikes rejected (83.4102ms)
+✔ unrelated endpoint evidence cannot confirm a finding (41.7423ms)
+✔ model supplied evidence cannot certify objective policy (111.2395ms)
+✔ CVSS published examples and zero impact (0.6406ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3204.8927

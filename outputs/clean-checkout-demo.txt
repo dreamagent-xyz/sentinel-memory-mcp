@@ -1,0 +1,34 @@
+
+> sentinel-memory-mcp@0.1.0 demo
+> npm run build && node dist/scripts/demo.js
+
+
+> sentinel-memory-mcp@0.1.0 build
+> tsc
+
+{
+  "date": "2026-09-27T14:18:40.549Z",
+  "protocol": "modern",
+  "synthetic_only": true,
+  "results": [
+    {
+      "finding": "private-object",
+      "classification": "CONFIRMED",
+      "evidence": [
+        "adb6ef7279ab4fbcc97955a58ef0e744ac2c3a4ea593e17c2efe288e35915d50",
+        "4bdc5ea0d3dc0419d03149748d43659051855570819d9952bb290bfa04845c42",
+        "0c6194b392306b883ad8deeeb7d9de86535231fdbdf1ba636941955b2975539f"
+      ]
+    },
+    {
+      "finding": "public-object",
+      "classification": "NOT-A-BUG",
+      "evidence": [
+        "d200cf1dff14e973bb00a297d5a10586942681fef279d3d8854204f2c31f81fd",
+        "6257bc3c57852e0f4df0979106ac096de003b60bd37d8c8c1b62d6845210625d",
+        "c724e86fe8d336722d96672f04af31f270198d892f8aae03d62e1d94d0dd5e02"
+      ]
+    }
+  ],
+  "completed_tasks": 1
+}

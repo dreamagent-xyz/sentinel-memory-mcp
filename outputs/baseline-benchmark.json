@@ -1,0 +1,341 @@
+{
+  "dataset": "Synthetic fixtures; retrieval-only similarity is deliberately not an authority for confirmation",
+  "rules": {
+    "accuracy": 1,
+    "confirmed_precision": 1,
+    "confirmed_recall": 0.2
+  },
+  "retrieval_only": {
+    "accuracy": 0.28125,
+    "confirmed_precision": 0.8,
+    "confirmed_recall": 0.2
+  },
+  "hybrid": {
+    "accuracy": 1,
+    "confirmed_precision": 1,
+    "confirmed_recall": 0.2
+  },
+  "hybrid_policy": "Deterministic verdict with retrieved context; model can only add advisory questions. It cannot improve or degrade verdict by design.",
+  "results": [
+    {
+      "id": "001",
+      "positive": true,
+      "expected": "CONFIRMED",
+      "rules": "CONFIRMED",
+      "retrieval": "CONFIRMED",
+      "hybrid": "CONFIRMED",
+      "rules_ms": 4.848600000000033,
+      "retrieval_ms": 1.596300000000042
+    },
+    {
+      "id": "002",
+      "positive": false,
+      "expected": "NOT-A-BUG",
+      "rules": "NOT-A-BUG",
+      "retrieval": "NOT-A-BUG",
+      "hybrid": "NOT-A-BUG",
+      "rules_ms": 1.0398999999999887,
+      "retrieval_ms": 0.509900000000016
+    },
+    {
+      "id": "003",
+      "positive": false,
+      "expected": "NOT-A-BUG",
+      "rules": "NOT-A-BUG",
+      "retrieval": "NOT-A-BUG",
+      "hybrid": "NOT-A-BUG",
+      "rules_ms": 1.2080000000000268,
+      "retrieval_ms": 0.6680000000000064
+    },
+    {
+      "id": "004",
+      "positive": false,
+      "expected": "NOT-A-BUG",
+      "rules": "NOT-A-BUG",
+      "retrieval": "NOT-A-BUG",
+      "hybrid": "NOT-A-BUG",
+      "rules_ms": 1.3817999999999984,
+      "retrieval_ms": 0.5914000000000215
+    },
+    {
+      "id": "005",
+      "positive": true,
+      "expected": "CONFIRMED",
+      "rules": "CONFIRMED",
+      "retrieval": "CONFIRMED",
+      "hybrid": "CONFIRMED",
+      "rules_ms": 1.074100000000044,
+      "retrieval_ms": 0.5568999999999846
+    },
+    {
+      "id": "006",
+      "positive": false,
+      "expected": "NOT-A-BUG",
+      "rules": "NOT-A-BUG",
+      "retrieval": "NOT-A-BUG",
+      "hybrid": "NOT-A-BUG",
+      "rules_ms": 1.0722000000000094,
+      "retrieval_ms": 0.5582999999999743
+    },
+    {
+      "id": "007",
+      "positive": false,
+      "expected": "NOT-A-BUG",
+      "rules": "NOT-A-BUG",
+      "retrieval": "INCONCLUSIVE",
+      "hybrid": "NOT-A-BUG",
+      "rules_ms": 0.8340000000000032,
+      "retrieval_ms": 0.31620000000003756
+    },
+    {
+      "id": "008",
+      "positive": true,
+      "expected": "CONFIRMED",
+      "rules": "CONFIRMED",
+      "retrieval": "CONFIRMED",
+      "hybrid": "CONFIRMED",
+      "rules_ms": 2.8817000000000235,
+      "retrieval_ms": 0.5731000000000108
+    },
+    {
+      "id": "009",
+      "positive": true,
+      "expected": "CONFIRMED",
+      "rules": "CONFIRMED",
+      "retrieval": "CONFIRMED",
+      "hybrid": "CONFIRMED",
+      "rules_ms": 1.0804999999999723,
+      "retrieval_ms": 0.7158000000000015
+    },
+    {
+      "id": "010",
+      "positive": false,
+      "expected": "NOT-A-BUG",
+      "rules": "NOT-A-BUG",
+      "retrieval": "INCONCLUSIVE",
+      "hybrid": "NOT-A-BUG",
+      "rules_ms": 0.7561000000000035,
+      "retrieval_ms": 0.5314000000000192
+    },
+    {
+      "id": "011",
+      "positive": false,
+      "expected": "NOT-A-BUG",
+      "rules": "NOT-A-BUG",
+      "retrieval": "CONFIRMED",
+      "hybrid": "NOT-A-BUG",
+      "rules_ms": 0.7717999999999847,
+      "retrieval_ms": 0.501199999999983
+    },
+    {
+      "id": "012",
+      "positive": false,
+      "expected": "NOT-A-BUG",
+      "rules": "NOT-A-BUG",
+      "retrieval": "INCONCLUSIVE",
+      "hybrid": "NOT-A-BUG",
+      "rules_ms": 2.1995000000000005,
+      "retrieval_ms": 0.7819000000000074
+    },
+    {
+      "id": "013",
+      "positive": false,
+      "expected": "NOT-A-BUG",
+      "rules": "NOT-A-BUG",
+      "retrieval": "INCONCLUSIVE",
+      "hybrid": "NOT-A-BUG",
+      "rules_ms": 1.23539999999997,
+      "retrieval_ms": 0.6625999999999976
+    },
+    {
+      "id": "014",
+      "positive": false,
+      "expected": "NOT-A-BUG",
+      "rules": "NOT-A-BUG",
+      "retrieval": "NOT-A-BUG",
+      "hybrid": "NOT-A-BUG",
+      "rules_ms": 0.7608999999999924,
+      "retrieval_ms": 0.5276999999999816
+    },
+    {
+      "id": "015",
+      "positive": false,
+      "expected": "NOT-A-BUG",
+      "rules": "NOT-A-BUG",
+      "retrieval": "INCONCLUSIVE",
+      "hybrid": "NOT-A-BUG",
+      "rules_ms": 1.1088999999999487,
+      "retrieval_ms": 0.38479999999998427
+    },
+    {
+      "id": "016",
+      "positive": false,
+      "expected": "NOT-A-BUG",
+      "rules": "NOT-A-BUG",
+      "retrieval": "INCONCLUSIVE",
+      "hybrid": "NOT-A-BUG",
+      "rules_ms": 0.6790000000000305,
+      "retrieval_ms": 0.3310000000000173
+    },
+    {
+      "id": "17",
+      "positive": true,
+      "expected": "LIKELY",
+      "rules": "LIKELY",
+      "retrieval": "INCONCLUSIVE",
+      "hybrid": "LIKELY",
+      "rules_ms": 0.9624000000000024,
+      "retrieval_ms": 0.5278999999999883
+    },
+    {
+      "id": "18",
+      "positive": true,
+      "expected": "LIKELY",
+      "rules": "LIKELY",
+      "retrieval": "NOT-A-BUG",
+      "hybrid": "LIKELY",
+      "rules_ms": 0.6702999999999975,
+      "retrieval_ms": 0.5579999999999927
+    },
+    {
+      "id": "19",
+      "positive": true,
+      "expected": "LIKELY",
+      "rules": "LIKELY",
+      "retrieval": "INCONCLUSIVE",
+      "hybrid": "LIKELY",
+      "rules_ms": 0.8219000000000278,
+      "retrieval_ms": 0.6403000000000247
+    },
+    {
+      "id": "20",
+      "positive": true,
+      "expected": "LIKELY",
+      "rules": "LIKELY",
+      "retrieval": "INCONCLUSIVE",
+      "hybrid": "LIKELY",
+      "rules_ms": 0.6836999999999875,
+      "retrieval_ms": 0.4996999999999616
+    },
+    {
+      "id": "21",
+      "positive": true,
+      "expected": "LIKELY",
+      "rules": "LIKELY",
+      "retrieval": "INCONCLUSIVE",
+      "hybrid": "LIKELY",
+      "rules_ms": 0.7380999999999744,
+      "retrieval_ms": 0.5844999999999914
+    },
+    {
+      "id": "22",
+      "positive": true,
+      "expected": "LIKELY",
+      "rules": "LIKELY",
+      "retrieval": "NOT-A-BUG",
+      "hybrid": "LIKELY",
+      "rules_ms": 3.030999999999949,
+      "retrieval_ms": 0.7284999999999968
+    },
+    {
+      "id": "23",
+      "positive": true,
+      "expected": "LIKELY",
+      "rules": "LIKELY",
+      "retrieval": "INCONCLUSIVE",
+      "hybrid": "LIKELY",
+      "rules_ms": 0.9354000000000156,
+      "retrieval_ms": 0.4544999999999959
+    },
+    {
+      "id": "24",
+      "positive": true,
+      "expected": "LIKELY",
+      "rules": "LIKELY",
+      "retrieval": "INCONCLUSIVE",
+      "hybrid": "LIKELY",
+      "rules_ms": 0.6768999999999892,
+      "retrieval_ms": 0.5174000000000092
+    },
+    {
+      "id": "25",
+      "positive": true,
+      "expected": "LIKELY",
+      "rules": "LIKELY",
+      "retrieval": "INCONCLUSIVE",
+      "hybrid": "LIKELY",
+      "rules_ms": 0.7760000000000105,
+      "retrieval_ms": 0.48270000000002256
+    },
+    {
+      "id": "26",
+      "positive": true,
+      "expected": "LIKELY",
+      "rules": "LIKELY",
+      "retrieval": "NOT-A-BUG",
+      "hybrid": "LIKELY",
+      "rules_ms": 1.2672000000000025,
+      "retrieval_ms": 0.606899999999996
+    },
+    {
+      "id": "27",
+      "positive": true,
+      "expected": "LIKELY",
+      "rules": "LIKELY",
+      "retrieval": "INCONCLUSIVE",
+      "hybrid": "LIKELY",
+      "rules_ms": 0.7558999999999969,
+      "retrieval_ms": 0.5425000000000182
+    },
+    {
+      "id": "28",
+      "positive": true,
+      "expected": "LIKELY",
+      "rules": "LIKELY",
+      "retrieval": "INCONCLUSIVE",
+      "hybrid": "LIKELY",
+      "rules_ms": 0.8614000000000033,
+      "retrieval_ms": 0.5263999999999669
+    },
+    {
+      "id": "29",
+      "positive": true,
+      "expected": "LIKELY",
+      "rules": "LIKELY",
+      "retrieval": "INCONCLUSIVE",
+      "hybrid": "LIKELY",
+      "rules_ms": 1.1552000000000362,
+      "retrieval_ms": 0.6675000000000182
+    },
+    {
+      "id": "30",
+      "positive": true,
+      "expected": "LIKELY",
+      "rules": "LIKELY",
+      "retrieval": "NOT-A-BUG",
+      "hybrid": "LIKELY",
+      "rules_ms": 0.7083000000000084,
+      "retrieval_ms": 0.5442000000000462
+    },
+    {
+      "id": "31",
+      "positive": true,
+      "expected": "LIKELY",
+      "rules": "LIKELY",
+      "retrieval": "INCONCLUSIVE",
+      "hybrid": "LIKELY",
+      "rules_ms": 1.1282999999999674,
+      "retrieval_ms": 0.6442999999999302
+    },
+    {
+      "id": "32",
+      "positive": true,
+      "expected": "LIKELY",
+      "rules": "LIKELY",
+      "retrieval": "INCONCLUSIVE",
+      "hybrid": "LIKELY",
+      "rules_ms": 1.2028000000000247,
+      "retrieval_ms": 0.9121999999999844
+    }
+  ]
+}

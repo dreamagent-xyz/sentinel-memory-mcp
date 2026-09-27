@@ -1,0 +1,110 @@
+
+> sentinel-memory-mcp@0.1.0 test
+> npm run build && node --test dist/tests/*.test.js
+
+
+> sentinel-memory-mcp@0.1.0 build
+> tsc
+
+(node:6332) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✖ context cache does not retain expired authorization (64.9577ms)
+✖ model memory cannot be stored as verified fact (42.4373ms)
+✖ evidence metadata tampering is detected, not just blob tampering (43.4177ms)
+✔ MCP legacy real stdio discovery, validation, persistence (1124.1181ms)
+✔ MCP auto real stdio discovery, validation, persistence (1974.6006ms)
+✔ malformed, invented evidence and extra model commands rejected (11.7593ms)
+✔ model timeout returns deterministic fallback (42.986ms)
+(node:15416) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ 50 tasks recover after database restart and changed state requires retest (217.7299ms)
+✔ context includes relevant graph neighbors and surfaces human correction (80.2368ms)
+(node:7624) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ reports include reproducible setup and evidence and fail draft gate (100.3799ms)
+✔ human correction prevents stale final report (64.8863ms)
+✔ redact JSON HTTP bodies and free-text secret assignments (0.6525ms)
+(node:15052) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ scope rejects unknown authorization, private networks and host lookalikes (67.1261ms)
+✔ local lab: controlled requests, evidence redaction, redirects, size and rate limits (128.2812ms)
+✔ SQL/FTS injection does not cross projects; integrity checks detect edits (42.8907ms)
+(node:22648) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ canonical hashing, type distinction and path containment (4.5079ms)
+✔ redaction preserves structure (3.6544ms)
+✔ versioned memory, dedupe, current-only search, graph isolation, audit (78.6255ms)
+(node:32668) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ private object confirmed; public/shared/admin lookalikes rejected (84.1812ms)
+✔ unrelated endpoint evidence cannot confirm a finding (46.7575ms)
+✔ model supplied evidence cannot certify objective policy (123.9051ms)
+✔ CVSS published examples and zero impact (0.675ms)
+ℹ tests 22
+ℹ suites 0
+ℹ pass 19
+ℹ fail 3
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3610.5465
+
+✖ failing tests:
+
+test at dist\tests\hardening.test.js:5:1
+✖ context cache does not retain expired authorization (64.9577ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  false !== true
+  
+      at TestContext.<anonymous> (file:///C:/hunting-mcp/dist/tests/hardening.test.js:12:16)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.start (node:internal/test_runner/test:1015:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at dist\tests\hardening.test.js:19:1
+✖ model memory cannot be stored as verified fact (42.4373ms)
+  AssertionError [ERR_ASSERTION]: Missing expected exception.
+      at TestContext.<anonymous> (file:///C:/hunting-mcp/dist/tests/hardening.test.js:20:12)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+      at Test.postRun (node:internal/test_runner/test:1247:19)
+      at Test.run (node:internal/test_runner/test:1175:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: undefined,
+    operator: 'throws',
+    diff: 'simple'
+  }
+
+test at dist\tests\hardening.test.js:25:1
+✖ evidence metadata tampering is detected, not just blob tampering (43.4177ms)
+  AssertionError [ERR_ASSERTION]: Missing expected exception.
+      at TestContext.<anonymous> (file:///C:/hunting-mcp/dist/tests/hardening.test.js:28:12)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+      at Test.postRun (node:internal/test_runner/test:1247:19)
+      at Test.run (node:internal/test_runner/test:1175:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: /integrity/,
+    operator: 'throws',
+    diff: 'simple'
+  }

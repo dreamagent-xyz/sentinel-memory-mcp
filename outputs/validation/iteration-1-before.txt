@@ -1,0 +1,73 @@
+
+> sentinel-memory-mcp@0.1.0 test
+> npm run build && node --test dist/tests/*.test.js
+
+
+> sentinel-memory-mcp@0.1.0 build
+> tsc
+
+✖ MCP legacy real stdio discovery, validation, persistence (557.8069ms)
+✖ MCP auto real stdio discovery, validation, persistence (939.793ms)
+(node:25872) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ canonical hashing, type distinction and path containment (3.5101ms)
+✔ redaction preserves structure (2.0404ms)
+✖ versioned memory, dedupe, current-only search, graph isolation, audit (36.5003ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 2
+ℹ fail 3
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4748.0889
+
+✖ failing tests:
+
+test at dist\tests\mcp.test.js:8:5
+✖ MCP legacy real stdio discovery, validation, persistence (557.8069ms)
+  AssertionError [ERR_ASSERTION]: {"content":[{"type":"text","text":"table evidence has 8 columns but 9 values were supplied"}],"isError":true}
+      at TestContext.<anonymous> (file:///C:/hunting-mcp/dist/tests/mcp.test.js:22:20)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1125:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at dist\tests\mcp.test.js:8:5
+✖ MCP auto real stdio discovery, validation, persistence (939.793ms)
+  AssertionError [ERR_ASSERTION]: {"_meta":{"io.modelcontextprotocol/serverInfo":{"name":"sentinel-memory","version":"0.1.0"}},"content":[{"type":"text","text":"table evidence has 8 columns but 9 values were supplied"}],"isError":true}
+      at TestContext.<anonymous> (file:///C:/hunting-mcp/dist/tests/mcp.test.js:22:20)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.run (node:internal/test_runner/test:1125:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at dist\tests\storage.test.js:8:1
+✖ versioned memory, dedupe, current-only search, graph isolation, audit (36.5003ms)
+  Error: table nodes has 11 columns but 12 values were supplied
+      at file:///C:/hunting-mcp/dist/src/storage/store.js:74:323
+      at Store.transaction (file:///C:/hunting-mcp/dist/src/storage/store.js:39:19)
+      at Store.putNode (file:///C:/hunting-mcp/dist/src/storage/store.js:73:151)
+      at TestContext.<anonymous> (file:///C:/hunting-mcp/dist/tests/storage.test.js:12:21)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+      at Test.postRun (node:internal/test_runner/test:1247:19)
+      at Test.run (node:internal/test_runner/test:1175:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5) {
+    code: 'ERR_SQLITE_ERROR',
+    errcode: 1,
+    errstr: 'SQL logic error'
+  }

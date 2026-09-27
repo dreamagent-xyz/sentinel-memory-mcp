@@ -1,0 +1,83 @@
+
+> sentinel-memory-mcp@0.1.0 test
+> npm run build && node --test dist/tests/*.test.js
+
+
+> sentinel-memory-mcp@0.1.0 build
+> tsc
+
+✔ MCP legacy real stdio discovery, validation, persistence (957.3342ms)
+✔ MCP auto real stdio discovery, validation, persistence (1763.003ms)
+(node:18196) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ 50 tasks recover after database restart and changed state requires retest (178.8741ms)
+✔ context includes relevant graph neighbors and surfaces human correction (67.3832ms)
+(node:51736) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ canonical hashing, type distinction and path containment (3.6552ms)
+✔ redaction preserves structure (2.9333ms)
+✔ versioned memory, dedupe, current-only search, graph isolation, audit (69.4132ms)
+(node:52936) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ private object confirmed; public/shared/admin lookalikes rejected (75.0516ms)
+✖ unrelated endpoint evidence cannot confirm a finding (40.9745ms)
+✖ model supplied evidence cannot certify objective policy (106.0025ms)
+✔ CVSS published examples and zero impact (0.7758ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 9
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3127.6242
+
+✖ failing tests:
+
+test at dist\tests\triage.test.js:20:1
+✖ unrelated endpoint evidence cannot confirm a finding (40.9745ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'CONFIRMED'
+  - 'INCONCLUSIVE'
+  
+      at TestContext.<anonymous> (file:///C:/hunting-mcp/dist/tests/triage.test.js:23:12)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+      at Test.postRun (node:internal/test_runner/test:1247:19)
+      at Test.run (node:internal/test_runner/test:1175:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'CONFIRMED',
+    expected: 'INCONCLUSIVE',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at dist\tests\triage.test.js:28:1
+✖ model supplied evidence cannot certify objective policy (106.0025ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'CONFIRMED'
+  - 'INCONCLUSIVE'
+  
+      at TestContext.<anonymous> (file:///C:/hunting-mcp/dist/tests/triage.test.js:32:12)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+      at Test.postRun (node:internal/test_runner/test:1247:19)
+      at Test.run (node:internal/test_runner/test:1175:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'CONFIRMED',
+    expected: 'INCONCLUSIVE',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

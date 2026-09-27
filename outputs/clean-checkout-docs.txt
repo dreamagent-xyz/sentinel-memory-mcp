@@ -1,0 +1,5 @@
+
+> sentinel-memory-mcp@0.1.0 docs:check
+> node scripts/check-docs.mjs
+
+Documentation check passed: 28 Markdown files, 80 local links/assets. External URLs and anchors are not validated.

@@ -1,0 +1,54 @@
+{
+  "name": "sentinel-memory-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Evidence-first cybersecurity MCP server with persistent graph memory, vulnerability triage and scoped research workflows.",
+  "license": "MIT",
+  "author": "vikrant-project",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vikrant-project/sentinel-memory-mcp.git"
+  },
+  "homepage": "https://github.com/vikrant-project/sentinel-memory-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/vikrant-project/sentinel-memory-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "cybersecurity",
+    "graph-memory",
+    "antigravity",
+    "codex",
+    "vulnerability-triage",
+    "sqlite",
+    "application-security"
+  ],
+  "type": "module",
+  "engines": {
+    "node": ">=24.14.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/src/mcp/server.js",
+    "test": "npm run build && node --test dist/tests/*.test.js",
+    "benchmark": "npm run build && node dist/benchmarks/run.js",
+    "configure": "npm run build && node dist/scripts/configure.js",
+    "demo": "npm run build && node dist/scripts/demo.js",
+    "docs:check": "node scripts/check-docs.mjs",
+    "docs:assets": "node scripts/assets.mjs",
+    "benchmark:models": "npm run build && node dist/benchmarks/models.js",
+    "benchmark:baselines": "npm run build && node dist/benchmarks/baselines.js"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "4.3.0",
+    "@modelcontextprotocol/client": "2.1.0",
+    "@modelcontextprotocol/server": "2.1.0",
+    "zod": "4.6.5"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.3",
+    "prettier": "3.9.9",
+    "sharp": "0.35.4",
+    "typescript": "7.0.2"
+  }
+}

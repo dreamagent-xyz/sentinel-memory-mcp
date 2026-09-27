@@ -1,0 +1,28 @@
+[
+  {
+    "spec": {
+      "id": "onnx-community/Qwen3-0.6B-ONNX",
+      "revision": "da1453100cf3ff33ef56d17983fc7a8648706db6",
+      "dtype": "q4",
+      "license": "See model card"
+    },
+    "status": "RAN",
+    "text": "<think>\n\n</think>\n\n```json\n{\n  \"classification\": \"INCONCLUSIVE\",\n  \"summary\": \"Insufficient evidence\",\n  \"evidence_ids\": [],\n  \"open_questions\": [\n    \"Who owns the object?\"\n  ]\n}\n```",
+    "latency_ms": 103168.1526,
+    "rss_bytes": 1966608384,
+    "cpu_microseconds": 47312000
+  },
+  {
+    "spec": {
+      "id": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "revision": "31b70e2e869a7173562077fd711b654946d38674",
+      "dtype": "q4",
+      "license": "apache-2.0"
+    },
+    "status": "RAN",
+    "text": "{\"classification\":\"INCONCLUSIVE\",\"summary\":\"Insufficient evidence\",\"evidence_ids\":[],\"open_questions\":[\"Who owns the object?\"]}",
+    "latency_ms": 163101.24300000002,
+    "rss_bytes": 2304000000,
+    "cpu_microseconds": 71469000
+  }
+]

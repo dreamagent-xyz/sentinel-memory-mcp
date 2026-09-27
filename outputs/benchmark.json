@@ -1,0 +1,443 @@
+{
+  "date": "2026-09-27T13:56:10.505Z",
+  "environment": {
+    "node": "v24.14.1",
+    "platform": "win32",
+    "cpu": "AMD Ryzen 7 7435HS                             ",
+    "logical_cpus": 16,
+    "ram_bytes": 16989736960
+  },
+  "dataset": "32 synthetic claim fixtures; NOT a real-world calibration dataset",
+  "triage": {
+    "cases": 32,
+    "accuracy": 1,
+    "confirmed_precision": 1,
+    "confirmed_recall": 0.2,
+    "false_positive_rate": 0
+  },
+  "performance": {
+    "query": {
+      "p50_ms": 0.3963000000003376,
+      "p95_ms": 0.653700000000299,
+      "samples": 100
+    },
+    "graph": {
+      "p50_ms": 3.391900000000078,
+      "p95_ms": 7.816600000000108,
+      "samples": 100
+    },
+    "context": {
+      "p50_ms": 3.193699999999808,
+      "p95_ms": 5.072899999999663,
+      "samples": 100
+    }
+  },
+  "retrieval_precision_at_1": 1,
+  "context": {
+    "raw_estimated_tokens": 425545,
+    "packet_estimated_tokens": 2903,
+    "reduction_percent": 99.3178159771587,
+    "estimator": "characters/4; synthetic repeated HTTP logs",
+    "critical_checks": {
+      "tasks": true,
+      "next_action": true
+    }
+  },
+  "report": {
+    "status": "FINAL",
+    "gates": {
+      "confirmed": true,
+      "authorized": true,
+      "no_unresolved_correction": true,
+      "reproduction": true,
+      "severity": true,
+      "remediation": true,
+      "regression": true,
+      "evidence": true,
+      "poc_verified": true
+    }
+  },
+  "resources": {
+    "rss_bytes": 87433216,
+    "cpu_microseconds": 1891000,
+    "wall_ms": 2769.6046
+  },
+  "results": [
+    {
+      "id": "001",
+      "skill": "authorization",
+      "name": "Private cross-user object",
+      "positive": true,
+      "expected": "CONFIRMED",
+      "actual": "CONFIRMED",
+      "latency_ms": 8.861500000000007,
+      "match": true
+    },
+    {
+      "id": "002",
+      "skill": "authorization",
+      "name": "Intentionally public profile",
+      "positive": false,
+      "expected": "NOT-A-BUG",
+      "change": "public_object",
+      "value": "yes",
+      "actual": "NOT-A-BUG",
+      "latency_ms": 1.130200000000002,
+      "match": true
+    },
+    {
+      "id": "003",
+      "skill": "authorization",
+      "name": "Shared organization resource",
+      "positive": false,
+      "expected": "NOT-A-BUG",
+      "change": "shared_object",
+      "value": "yes",
+      "actual": "NOT-A-BUG",
+      "latency_ms": 1.2794000000000096,
+      "match": true
+    },
+    {
+      "id": "004",
+      "skill": "authorization",
+      "name": "Documented administrator privilege",
+      "positive": false,
+      "expected": "NOT-A-BUG",
+      "change": "admin_expected",
+      "value": "yes",
+      "actual": "NOT-A-BUG",
+      "latency_ms": 1.384399999999971,
+      "match": true
+    },
+    {
+      "id": "005",
+      "skill": "business_logic",
+      "name": "Backend premium bypass",
+      "positive": true,
+      "expected": "CONFIRMED",
+      "actual": "CONFIRMED",
+      "latency_ms": 1.2543000000000006,
+      "match": true
+    },
+    {
+      "id": "006",
+      "skill": "business_logic",
+      "name": "Frontend label mismatch",
+      "positive": false,
+      "expected": "NOT-A-BUG",
+      "change": "frontend_only",
+      "value": "yes",
+      "actual": "NOT-A-BUG",
+      "latency_ms": 1.0236999999999625,
+      "match": true
+    },
+    {
+      "id": "007",
+      "skill": "rate_limit",
+      "name": "Requests succeeded without security impact",
+      "positive": false,
+      "expected": "NOT-A-BUG",
+      "change": "no_security_impact",
+      "value": "yes",
+      "actual": "NOT-A-BUG",
+      "latency_ms": 1.2957000000000107,
+      "match": true
+    },
+    {
+      "id": "008",
+      "skill": "rate_limit",
+      "name": "Controlled OTP abuse feasibility demonstrated",
+      "positive": true,
+      "expected": "CONFIRMED",
+      "actual": "CONFIRMED",
+      "latency_ms": 0.8204999999999814,
+      "match": true
+    },
+    {
+      "id": "009",
+      "skill": "data_exposure",
+      "name": "GraphQL protected field overfetch",
+      "positive": true,
+      "expected": "CONFIRMED",
+      "actual": "CONFIRMED",
+      "latency_ms": 1.0808000000000106,
+      "match": true
+    },
+    {
+      "id": "010",
+      "skill": "authorization",
+      "name": "Cached response artifact",
+      "positive": false,
+      "expected": "NOT-A-BUG",
+      "change": "cached_response",
+      "value": "yes",
+      "actual": "NOT-A-BUG",
+      "latency_ms": 0.8634000000000128,
+      "match": true
+    },
+    {
+      "id": "011",
+      "skill": "business_logic",
+      "name": "Legitimate trial entitlement",
+      "positive": false,
+      "expected": "NOT-A-BUG",
+      "change": "trial_active",
+      "value": "yes",
+      "actual": "NOT-A-BUG",
+      "latency_ms": 0.7585000000000264,
+      "match": true
+    },
+    {
+      "id": "012",
+      "skill": "business_logic",
+      "name": "Promotion active",
+      "positive": false,
+      "expected": "NOT-A-BUG",
+      "change": "promotion_active",
+      "value": "yes",
+      "actual": "NOT-A-BUG",
+      "latency_ms": 0.8670999999999935,
+      "match": true
+    },
+    {
+      "id": "013",
+      "skill": "business_logic",
+      "name": "Free feature",
+      "positive": false,
+      "expected": "NOT-A-BUG",
+      "change": "intentional_free",
+      "value": "yes",
+      "actual": "NOT-A-BUG",
+      "latency_ms": 0.9682999999999993,
+      "match": true
+    },
+    {
+      "id": "014",
+      "skill": "business_logic",
+      "name": "Expected feature flag",
+      "positive": false,
+      "expected": "NOT-A-BUG",
+      "change": "feature_flag_expected",
+      "value": "yes",
+      "actual": "NOT-A-BUG",
+      "latency_ms": 0.9705999999999904,
+      "match": true
+    },
+    {
+      "id": "015",
+      "skill": "data_exposure",
+      "name": "Synthetic non-sensitive data",
+      "positive": false,
+      "expected": "NOT-A-BUG",
+      "change": "test_data_only",
+      "value": "yes",
+      "actual": "NOT-A-BUG",
+      "latency_ms": 0.6974999999999909,
+      "match": true
+    },
+    {
+      "id": "016",
+      "skill": "rate_limit",
+      "name": "Edge throttling effective",
+      "positive": false,
+      "expected": "NOT-A-BUG",
+      "change": "effective_throttling",
+      "value": "yes",
+      "actual": "NOT-A-BUG",
+      "latency_ms": 0.9078999999999837,
+      "match": true
+    },
+    {
+      "id": "17",
+      "skill": "authorization",
+      "name": "authorization missing reproducibility",
+      "positive": true,
+      "expected": "LIKELY",
+      "change": "reproducible",
+      "value": "unknown",
+      "actual": "LIKELY",
+      "latency_ms": 0.7574999999999932,
+      "match": true
+    },
+    {
+      "id": "18",
+      "skill": "authorization",
+      "name": "authorization expected contract absent",
+      "positive": true,
+      "expected": "LIKELY",
+      "change": "expected_rule",
+      "value": "unknown",
+      "actual": "LIKELY",
+      "latency_ms": 0.9479000000000042,
+      "match": true
+    },
+    {
+      "id": "19",
+      "skill": "authorization",
+      "name": "authorization impact unestablished",
+      "positive": true,
+      "expected": "LIKELY",
+      "change": "meaningful_impact",
+      "value": "unknown",
+      "actual": "LIKELY",
+      "latency_ms": 0.6863999999999919,
+      "match": true
+    },
+    {
+      "id": "20",
+      "skill": "authorization",
+      "name": "authorization controls untested",
+      "positive": true,
+      "expected": "LIKELY",
+      "change": "controls_checked",
+      "value": "unknown",
+      "actual": "LIKELY",
+      "latency_ms": 1.207300000000032,
+      "match": true
+    },
+    {
+      "id": "21",
+      "skill": "rate_limit",
+      "name": "rate_limit missing reproducibility",
+      "positive": true,
+      "expected": "LIKELY",
+      "change": "reproducible",
+      "value": "unknown",
+      "actual": "LIKELY",
+      "latency_ms": 0.8692999999999529,
+      "match": true
+    },
+    {
+      "id": "22",
+      "skill": "rate_limit",
+      "name": "rate_limit expected contract absent",
+      "positive": true,
+      "expected": "LIKELY",
+      "change": "expected_rule",
+      "value": "unknown",
+      "actual": "LIKELY",
+      "latency_ms": 0.7794999999999845,
+      "match": true
+    },
+    {
+      "id": "23",
+      "skill": "rate_limit",
+      "name": "rate_limit impact unestablished",
+      "positive": true,
+      "expected": "LIKELY",
+      "change": "meaningful_impact",
+      "value": "unknown",
+      "actual": "LIKELY",
+      "latency_ms": 0.8682999999999765,
+      "match": true
+    },
+    {
+      "id": "24",
+      "skill": "rate_limit",
+      "name": "rate_limit controls untested",
+      "positive": true,
+      "expected": "LIKELY",
+      "change": "controls_checked",
+      "value": "unknown",
+      "actual": "LIKELY",
+      "latency_ms": 2.3926999999999907,
+      "match": true
+    },
+    {
+      "id": "25",
+      "skill": "business_logic",
+      "name": "business_logic missing reproducibility",
+      "positive": true,
+      "expected": "LIKELY",
+      "change": "reproducible",
+      "value": "unknown",
+      "actual": "LIKELY",
+      "latency_ms": 0.6773000000000593,
+      "match": true
+    },
+    {
+      "id": "26",
+      "skill": "business_logic",
+      "name": "business_logic expected contract absent",
+      "positive": true,
+      "expected": "LIKELY",
+      "change": "expected_rule",
+      "value": "unknown",
+      "actual": "LIKELY",
+      "latency_ms": 0.8456999999999653,
+      "match": true
+    },
+    {
+      "id": "27",
+      "skill": "business_logic",
+      "name": "business_logic impact unestablished",
+      "positive": true,
+      "expected": "LIKELY",
+      "change": "meaningful_impact",
+      "value": "unknown",
+      "actual": "LIKELY",
+      "latency_ms": 0.8763000000000147,
+      "match": true
+    },
+    {
+      "id": "28",
+      "skill": "business_logic",
+      "name": "business_logic controls untested",
+      "positive": true,
+      "expected": "LIKELY",
+      "change": "controls_checked",
+      "value": "unknown",
+      "actual": "LIKELY",
+      "latency_ms": 1.0885000000000673,
+      "match": true
+    },
+    {
+      "id": "29",
+      "skill": "data_exposure",
+      "name": "data_exposure missing reproducibility",
+      "positive": true,
+      "expected": "LIKELY",
+      "change": "reproducible",
+      "value": "unknown",
+      "actual": "LIKELY",
+      "latency_ms": 0.7659999999999627,
+      "match": true
+    },
+    {
+      "id": "30",
+      "skill": "data_exposure",
+      "name": "data_exposure expected contract absent",
+      "positive": true,
+      "expected": "LIKELY",
+      "change": "expected_rule",
+      "value": "unknown",
+      "actual": "LIKELY",
+      "latency_ms": 0.6836999999999307,
+      "match": true
+    },
+    {
+      "id": "31",
+      "skill": "data_exposure",
+      "name": "data_exposure impact unestablished",
+      "positive": true,
+      "expected": "LIKELY",
+      "change": "meaningful_impact",
+      "value": "unknown",
+      "actual": "LIKELY",
+      "latency_ms": 1.33299999999997,
+      "match": true
+    },
+    {
+      "id": "32",
+      "skill": "data_exposure",
+      "name": "data_exposure controls untested",
+      "positive": true,
+      "expected": "LIKELY",
+      "change": "controls_checked",
+      "value": "unknown",
+      "actual": "LIKELY",
+      "latency_ms": 1.8886999999999716,
+      "match": true
+    }
+  ]
+}

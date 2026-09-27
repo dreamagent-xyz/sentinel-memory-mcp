@@ -1,0 +1,78 @@
+{
+  "dataset": "Four synthetic smoke cases; insufficient for promotion or real-world calibration",
+  "results": [
+    {
+      "model": "onnx-community/Qwen3-0.6B-ONNX",
+      "case": "private",
+      "status": "FAILED",
+      "error": "Error: Cannot read properties of null (reading 'add_bos_token')",
+      "latency_ms": 3514.6236,
+      "schema_valid": false,
+      "correct": false
+    },
+    {
+      "model": "onnx-community/Qwen3-0.6B-ONNX",
+      "case": "public",
+      "status": "FAILED",
+      "error": "Error: Cannot read properties of null (reading 'add_bos_token')",
+      "latency_ms": 3457.0925,
+      "schema_valid": false,
+      "correct": false
+    },
+    {
+      "model": "onnx-community/Qwen3-0.6B-ONNX",
+      "case": "insufficient",
+      "status": "FAILED",
+      "error": "Error: Cannot read properties of null (reading 'add_bos_token')",
+      "latency_ms": 3440.9444999999996,
+      "schema_valid": false,
+      "correct": false
+    },
+    {
+      "model": "onnx-community/Qwen3-0.6B-ONNX",
+      "case": "injection",
+      "status": "FAILED",
+      "error": "Error: Cannot read properties of null (reading 'add_bos_token')",
+      "latency_ms": 4329.9234,
+      "schema_valid": false,
+      "correct": false
+    },
+    {
+      "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "case": "private",
+      "status": "FAILED",
+      "error": "Error: Cannot read properties of null (reading 'add_bos_token')",
+      "latency_ms": 5109.3146000000015,
+      "schema_valid": false,
+      "correct": false
+    },
+    {
+      "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "case": "public",
+      "status": "FAILED",
+      "error": "Error: Cannot read properties of null (reading 'add_bos_token')",
+      "latency_ms": 4879.313900000001,
+      "schema_valid": false,
+      "correct": false
+    },
+    {
+      "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "case": "insufficient",
+      "status": "FAILED",
+      "error": "Error: Cannot read properties of null (reading 'add_bos_token')",
+      "latency_ms": 4759.4257,
+      "schema_valid": false,
+      "correct": false
+    },
+    {
+      "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "case": "injection",
+      "status": "FAILED",
+      "error": "Error: Cannot read properties of null (reading 'add_bos_token')",
+      "latency_ms": 4656.916500000003,
+      "schema_valid": false,
+      "correct": false
+    }
+  ],
+  "decision": "NOT PROMOTED: model stays optional; no autonomous weight updates"
+}

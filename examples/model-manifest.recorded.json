@@ -1,0 +1,14 @@
+[
+  {
+    "id": "onnx-community/Qwen3-0.6B-ONNX",
+    "revision": "da1453100cf3ff33ef56d17983fc7a8648706db6",
+    "dtype": "q4",
+    "license": "See model card"
+  },
+  {
+    "id": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "revision": "31b70e2e869a7173562077fd711b654946d38674",
+    "dtype": "q4",
+    "license": "apache-2.0"
+  }
+]

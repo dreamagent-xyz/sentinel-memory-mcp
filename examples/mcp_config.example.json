@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "sentinel-memory": {
+      "command": "node",
+      "args": ["/absolute/path/sentinel-memory-mcp/dist/src/mcp/server.js"],
+      "cwd": "/absolute/path/sentinel-memory-mcp",
+      "env": {
+        "SENTINEL_DB": "/absolute/path/sentinel-memory-mcp/data/sentinel.sqlite"
+      }
+    }
+  }
+}
