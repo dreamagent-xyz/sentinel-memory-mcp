@@ -1,7 +1,7 @@
 <p align="center"><img src="docs/assets/hero.png" alt="Sentinel Memory MCP — persistent memory, evidence-first cybersecurity and controlled intelligence" width="100%"></p>
 
 <p align="center">
-<a href="https://github.com/vikrant-project/sentinel-memory-mcp/actions/workflows/ci.yml"><img src="https://github.com/vikrant-project/sentinel-memory-mcp/actions/workflows/ci.yml/badge.svg" alt="CI status"></a>
+<a href="https://github.com/dreamagent-xyz/sentinel-memory-mcp/actions/workflows/ci.yml"><img src="https://github.com/dreamagent-xyz/sentinel-memory-mcp/actions/workflows/ci.yml/badge.svg" alt="CI status"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-34d399?style=flat-square" alt="MIT license"></a>
 <img src="https://img.shields.io/badge/Node.js-24%2B-7dd3fc?style=flat-square" alt="Node.js 24+">
 <img src="https://img.shields.io/badge/transport-stdio-a5b4fc?style=flat-square" alt="stdio transport">
@@ -36,7 +36,7 @@ Security investigations outlive a chat window. Repeated logs bury useful facts, 
 **Prerequisites:** Git and Node.js **24.14+**. No cloud API key, Neo4j, Docker or model download is required for core features.
 
 ```bash
-git clone https://github.com/vikrant-project/sentinel-memory-mcp.git
+git clone https://github.com/dreamagent-xyz/sentinel-memory-mcp.git
 cd sentinel-memory-mcp
 npm ci
 npm test
@@ -195,6 +195,6 @@ No repository can guarantee that. Clear descriptions, useful examples, descripti
 
 ## License and credits
 
-Project code, original diagrams and documentation: [MIT](LICENSE), © 2026 [vikrant-project](https://github.com/vikrant-project). Dependencies and model checkpoints retain their own licenses. Built with the official MCP TypeScript SDK, Node.js, SQLite, Zod and optional Hugging Face Transformers.js.
+Project code, original diagrams and documentation: [MIT](LICENSE), © 2026 [dreamagent-xyz](https://github.com/dreamagent-xyz). Dependencies and model checkpoints retain their own licenses. Built with the official MCP TypeScript SDK, Node.js, SQLite, Zod and optional Hugging Face Transformers.js.
 
 If useful, star the project or open a reproducible issue. Contributions that improve evidence quality and reduce false positives are welcome.

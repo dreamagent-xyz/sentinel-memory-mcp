@@ -2,25 +2,25 @@
 
 > Early-stage, MIT-licensed cybersecurity MCP server for persistent SQLite graph memory, evidence-backed triage and authorized API security workflows. Local stdio transport; optional local models disabled by default.
 
-Repository: https://github.com/vikrant-project/sentinel-memory-mcp
+Repository: https://github.com/dreamagent-xyz/sentinel-memory-mcp
 
 ## Start
-- [README](https://github.com/vikrant-project/sentinel-memory-mcp/blob/main/README.md): purpose, quick start, actual capabilities and limits.
-- [Project facts](https://github.com/vikrant-project/sentinel-memory-mcp/blob/main/docs/AI-SEARCH-GUIDE.md): concise factual overview for retrieval.
-- [Antigravity](https://github.com/vikrant-project/sentinel-memory-mcp/blob/main/docs/guides/ANTIGRAVITY.md): workspace MCP configuration.
-- [Codex](https://github.com/vikrant-project/sentinel-memory-mcp/blob/main/docs/guides/CODEX.md): CLI and TOML setup.
-- [Self-hosting](https://github.com/vikrant-project/sentinel-memory-mcp/blob/main/docs/guides/HOSTING.md): local, Docker and SSH deployment boundaries.
+- [README](https://github.com/dreamagent-xyz/sentinel-memory-mcp/blob/main/README.md): purpose, quick start, actual capabilities and limits.
+- [Project facts](https://github.com/dreamagent-xyz/sentinel-memory-mcp/blob/main/docs/AI-SEARCH-GUIDE.md): concise factual overview for retrieval.
+- [Antigravity](https://github.com/dreamagent-xyz/sentinel-memory-mcp/blob/main/docs/guides/ANTIGRAVITY.md): workspace MCP configuration.
+- [Codex](https://github.com/dreamagent-xyz/sentinel-memory-mcp/blob/main/docs/guides/CODEX.md): CLI and TOML setup.
+- [Self-hosting](https://github.com/dreamagent-xyz/sentinel-memory-mcp/blob/main/docs/guides/HOSTING.md): local, Docker and SSH deployment boundaries.
 
 ## Technical reference
-- [Architecture](https://github.com/vikrant-project/sentinel-memory-mcp/blob/main/docs/ARCHITECTURE.md): storage, trust channels and execution flow.
-- [Schemas](https://github.com/vikrant-project/sentinel-memory-mcp/blob/main/docs/SCHEMAS.md): tool payloads and resources.
-- [Security policy](https://github.com/vikrant-project/sentinel-memory-mcp/blob/main/SECURITY.md): threat boundaries and reporting.
-- [Limitations](https://github.com/vikrant-project/sentinel-memory-mcp/blob/main/docs/LIMITATIONS.md): unsupported behavior and unverified claims.
+- [Architecture](https://github.com/dreamagent-xyz/sentinel-memory-mcp/blob/main/docs/ARCHITECTURE.md): storage, trust channels and execution flow.
+- [Schemas](https://github.com/dreamagent-xyz/sentinel-memory-mcp/blob/main/docs/SCHEMAS.md): tool payloads and resources.
+- [Security policy](https://github.com/dreamagent-xyz/sentinel-memory-mcp/blob/main/SECURITY.md): threat boundaries and reporting.
+- [Limitations](https://github.com/dreamagent-xyz/sentinel-memory-mcp/blob/main/docs/LIMITATIONS.md): unsupported behavior and unverified claims.
 
 ## Evidence
-- [Status](https://github.com/vikrant-project/sentinel-memory-mcp/blob/main/outputs/STATUS.md): subsystem status matrix.
-- [Benchmarks](https://github.com/vikrant-project/sentinel-memory-mcp/blob/main/outputs/benchmark.json): synthetic fixture performance and latency.
-- [Model experiments](https://github.com/vikrant-project/sentinel-memory-mcp/blob/main/outputs/model-benchmark.json): failures, timeouts and strict schema results.
-- [Hardening iterations](https://github.com/vikrant-project/sentinel-memory-mcp/blob/main/outputs/ITERATIONS.md): measured before/after regression evidence.
+- [Status](https://github.com/dreamagent-xyz/sentinel-memory-mcp/blob/main/outputs/STATUS.md): subsystem status matrix.
+- [Benchmarks](https://github.com/dreamagent-xyz/sentinel-memory-mcp/blob/main/outputs/benchmark.json): synthetic fixture performance and latency.
+- [Model experiments](https://github.com/dreamagent-xyz/sentinel-memory-mcp/blob/main/outputs/model-benchmark.json): failures, timeouts and strict schema results.
+- [Hardening iterations](https://github.com/dreamagent-xyz/sentinel-memory-mcp/blob/main/outputs/ITERATIONS.md): measured before/after regression evidence.
 
 Core scope is graph memory and evidence-gated security workflows, not autonomous exploitation or universal vulnerability detection. Synthetic results are not real-world accuracy estimates. No search ranking or endorsement is guaranteed.

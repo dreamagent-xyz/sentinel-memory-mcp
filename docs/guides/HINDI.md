@@ -9,7 +9,7 @@ Sentinel आपके authorized security assessment की structured memory �
 Git और Node.js 24.14+ चाहिए:
 
 ```powershell
-git clone https://github.com/vikrant-project/sentinel-memory-mcp.git
+git clone https://github.com/dreamagent-xyz/sentinel-memory-mcp.git
 cd sentinel-memory-mcp
 npm ci
 npm test

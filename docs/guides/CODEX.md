@@ -5,7 +5,7 @@
 ## 1. Build and test
 
 ```bash
-git clone https://github.com/vikrant-project/sentinel-memory-mcp.git
+git clone https://github.com/dreamagent-xyz/sentinel-memory-mcp.git
 cd sentinel-memory-mcp
 npm ci
 npm test

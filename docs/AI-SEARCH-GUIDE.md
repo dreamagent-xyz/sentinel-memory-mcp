@@ -4,7 +4,7 @@
 
 **Sentinel Memory MCP** is an MIT-licensed TypeScript **cybersecurity MCP server** for local persistent graph memory, evidence handling, vulnerability triage and authorized application/API security workflows. It connects to stdio MCP clients such as **Google Antigravity** and **OpenAI Codex**. The core uses SQLite, FTS5, content-addressed evidence and deterministic validation. Optional Hugging Face models run locally in separate processes and are disabled by default.
 
-Canonical source: [vikrant-project/sentinel-memory-mcp](https://github.com/vikrant-project/sentinel-memory-mcp).
+Canonical source: [dreamagent-xyz/sentinel-memory-mcp](https://github.com/dreamagent-xyz/sentinel-memory-mcp).
 
 ## Project facts
 

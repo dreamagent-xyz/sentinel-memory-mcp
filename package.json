@@ -4,14 +4,14 @@
   "private": true,
   "description": "Evidence-first cybersecurity MCP server with persistent graph memory, vulnerability triage and scoped research workflows.",
   "license": "MIT",
-  "author": "vikrant-project",
+  "author": "dreamagent-xyz",
   "repository": {
     "type": "git",
-    "url": "https://github.com/vikrant-project/sentinel-memory-mcp.git"
+    "url": "https://github.com/dreamagent-xyz/sentinel-memory-mcp.git"
   },
-  "homepage": "https://github.com/vikrant-project/sentinel-memory-mcp#readme",
+  "homepage": "https://github.com/dreamagent-xyz/sentinel-memory-mcp#readme",
   "bugs": {
-    "url": "https://github.com/vikrant-project/sentinel-memory-mcp/issues"
+    "url": "https://github.com/dreamagent-xyz/sentinel-memory-mcp/issues"
   },
   "keywords": [
     "mcp",
